@@ -1,0 +1,41 @@
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# macOS system files
+.DS_Store
+
+# Python environment/version files
+.python-version
+
+# Chroma data
+.chroma_data/
+
+# Jupyter notebooks
+*.ipynb
+
+# Lock files
+uv.lock
+
+# Python cache
+.mypy_cache/
+.pytest_cache/
+
+# Other
+*.log

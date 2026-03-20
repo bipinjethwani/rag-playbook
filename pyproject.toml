@@ -1,0 +1,12 @@
+[project]
+name = "rag-playbook"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chroma-haystack>=4.2.0",
+    "chromadb>=1.5.5",
+    "haystack-ai>=2.25.1",
+    "sentence-transformers>=5.2.3",
+]
